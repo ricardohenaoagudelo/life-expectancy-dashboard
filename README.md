@@ -14,7 +14,12 @@ La aplicación permite explorar la información mediante filtros interactivos, c
 
 ## Aplicación publicada
 
-El enlace de acceso público se incorporará después del despliegue en Streamlit Community Cloud.
+El dashboard se encuentra disponible públicamente en Streamlit Community Cloud.
+
+[Acceder al dashboard interactivo](https://life-expectancy-unad.streamlit.app/)
+
+No requiere instalación de software y puede consultarse
+directamente desde un navegador web.
 
 ## Principales hallazgos
 
